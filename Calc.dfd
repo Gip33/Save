@@ -1,0 +1,429 @@
+ Dfd (c)
+1
+1
+8
+0
+0
+6
+1
+3
+opt
+1
+1
+9
+1
+7
+opt !=0
+4
+1
+127
+'Select the operation: 
+0) Exit 
+1) Root
+2) Exponent
+3) Division
+4) Sine
+5) Tangent
+6) Logaritmh
+7) Neperian Logarithm'
+5
+1
+3
+opt
+9
+1
+16
+(opt<0)or(opt>7)
+4
+1
+36
+opt, ' number is not a valid option'
+4
+1
+127
+'Select the operation: 
+0) Exit 
+1) Root
+2) Exponent
+3) Division
+4) Sine
+5) Tangent
+6) Logaritmh
+7) Neperian Logarithm'
+5
+1
+3
+opt
+11
+7
+0
+1
+7
+opt = 0
+7
+1
+1
+7
+opt = 1
+12
+1
+4
+root
+1
+9
+num,index
+13
+7
+1
+1
+7
+opt = 2
+12
+1
+8
+exponent
+1
+8
+num,expo
+13
+7
+1
+1
+7
+opt = 3
+12
+1
+3
+div
+1
+7
+num,den
+13
+7
+1
+1
+7
+opt = 4
+12
+1
+4
+sine
+1
+3
+num
+13
+7
+1
+1
+7
+opt = 5
+12
+1
+7
+tangent
+1
+3
+num
+13
+7
+1
+1
+7
+opt = 6
+12
+1
+9
+logarithm
+1
+3
+num
+13
+12
+1
+10
+nlogarithm
+1
+3
+num
+13
+13
+13
+13
+13
+13
+13
+13
+11
+4
+1
+9
+'Goodbye'
+1
+2
+1
+4
+root
+1
+9
+num,index
+1
+27
+Takes the root off a number
+4
+1
+19
+'Write the index: '
+5
+1
+5
+index
+7
+1
+1
+14
+index MOD 2 =0
+4
+1
+20
+'Write the number: '
+5
+1
+3
+num
+7
+1
+1
+7
+num < 0
+4
+1
+39
+'Negative number`s roots are imaginary'
+13
+6
+1
+3
+num
+13
+num^(1/index)
+13
+13
+4
+1
+20
+'Write the number: '
+5
+1
+3
+num
+6
+1
+3
+num
+13
+num^(1/index)
+13
+4
+1
+3
+num
+3
+2
+1
+8
+exponent
+1
+8
+num,expo
+1
+29
+Takes the square off a number
+4
+1
+22
+'Write the exponent: '
+5
+1
+4
+expo
+4
+1
+20
+'Write the number: '
+5
+1
+3
+num
+6
+1
+3
+num
+8
+num^expo
+4
+1
+3
+num
+3
+2
+1
+3
+div
+1
+7
+num,den
+1
+19
+Divides two numbers
+4
+1
+23
+'Write the numerator: '
+5
+1
+3
+num
+4
+1
+25
+'Write the denominator: '
+5
+1
+3
+den
+9
+1
+7
+den = 0
+4
+1
+29
+'The denominator cannot be 0'
+4
+1
+25
+'Write the denominator: '
+5
+1
+3
+den
+11
+6
+1
+3
+div
+7
+num/den
+4
+1
+3
+div
+3
+2
+1
+4
+sine
+1
+3
+num
+0
+4
+1
+23
+'Write the numerator: '
+5
+1
+3
+num
+6
+1
+3
+num
+8
+sin(num)
+4
+1
+3
+num
+3
+2
+1
+7
+tangent
+1
+3
+num
+0
+4
+1
+23
+'Write the numerator: '
+5
+1
+3
+num
+6
+1
+3
+num
+8
+tan(num)
+4
+1
+3
+num
+3
+2
+1
+9
+logarithm
+1
+3
+num
+0
+4
+1
+23
+'Write the numerator: '
+5
+1
+3
+num
+6
+1
+3
+num
+8
+log(num)
+4
+1
+3
+num
+3
+2
+1
+10
+nlogarithm
+1
+3
+num
+0
+4
+1
+23
+'Write the numerator: '
+5
+1
+3
+num
+6
+1
+3
+num
+7
+ln(num)
+4
+1
+3
+num
+3
